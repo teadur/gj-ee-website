@@ -15,7 +15,7 @@ then open http://localhost:8000.
 
 Search for `PLACEHOLDER` in the HTML. Guessed content:
 - Hero tagline and intro
-- The four service cards (guessed from the registered activity, IT consultancy)
+- Service cards 1, 2 and 4 (card 3, infrastructure as code, is confirmed)
 - The About paragraph
 
 Confirmed facts (from the business register): name, registry code, VAT number, founding date, address, email.
