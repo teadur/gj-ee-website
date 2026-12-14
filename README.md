@@ -14,7 +14,6 @@ then open http://localhost:8000.
 ## Placeholders to replace
 
 Search for `PLACEHOLDER` in the HTML. Guessed content:
-- Hero tagline
 - WireGuard (services card 2), GCP/UpCloud and Nextcloud (card 4)
 
 
