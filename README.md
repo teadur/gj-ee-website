@@ -11,11 +11,9 @@ Static website for Good Job OÜ. Plain HTML and CSS, no build step, no JavaScrip
 
 then open http://localhost:8000.
 
-## Placeholders to replace
+## Content
 
-Search for `PLACEHOLDER` in the HTML. Guessed content:
-- WireGuard (services card 2), GCP/UpCloud and Nextcloud (card 4)
-
+All copy is confirmed by Georg (2026-12-14). Source drafts: project files content/copy.et.md and copy.en.md.
 
 Confirmed facts (from the business register): name, registry code, VAT number, founding date, address, email.
 
