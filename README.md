@@ -14,9 +14,9 @@ then open http://localhost:8000.
 ## Placeholders to replace
 
 Search for `PLACEHOLDER` in the HTML. Guessed content:
-- Hero tagline and intro
-- Service cards 1, 2 and 4 (card 3, infrastructure as code, is confirmed)
-- The About paragraph
+- Hero tagline
+- WireGuard (services card 2), GCP/UpCloud and Nextcloud (card 4)
+
 
 Confirmed facts (from the business register): name, registry code, VAT number, founding date, address, email.
 

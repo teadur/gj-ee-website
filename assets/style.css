@@ -29,7 +29,7 @@ nav .lang{border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;
 section{padding:4rem 0;border-top:1px solid var(--line)}
 h2{font-size:1.8rem;letter-spacing:-.02em;margin:0 0 .5rem}
 .lead{color:var(--muted);margin:0 0 2rem;max-width:40rem}
-.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.5rem}
 .card h3{margin:0 0 .4rem;font-size:1.1rem}
 .card p{margin:0;color:var(--muted);font-size:.98rem}
