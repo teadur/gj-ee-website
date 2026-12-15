@@ -52,3 +52,5 @@ a.card.partner h3 span{color:var(--accent);font-size:.8em}
 .stat{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.25rem}
 .stat b{font-size:2rem;line-height:1;color:var(--accent);letter-spacing:-.03em;min-width:2.6rem}
 .stat h4{margin:0 0 .2rem;font-size:1rem}.stat p{margin:0;color:var(--muted);font-size:.93rem}.stat small{color:var(--muted);font-size:.8rem}
+.version{margin-left:.75rem;font-size:.85em;opacity:.85}
+.version a{color:inherit}
