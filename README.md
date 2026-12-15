@@ -37,4 +37,4 @@ Any static host works: copy the whole folder to the web root.
 
 ## Analytics
 
-Cloudflare Web Analytics, which sets no cookies, so the site has no consent banner. The beacon is at the end of `<body>` on both pages. Replace `CF_TOKEN_PLACEHOLDER` with the site token from the Cloudflare dashboard.
+Cloudflare Web Analytics, which sets no cookies, so the site has no consent banner. The beacon is at the end of `<body>` on both pages.
