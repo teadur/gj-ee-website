@@ -38,3 +38,9 @@ h2{font-size:1.8rem;letter-spacing:-.02em;margin:0 0 .5rem}
 footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 @media (max-width:560px){ nav a:not(.lang){display:none} .hero{padding-top:3rem;padding-bottom:2.5rem} .btn.ghost{margin:.75rem 0 0} }
+.consent{position:fixed;left:1rem;right:1rem;bottom:1rem;max-width:40rem;margin:0 auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.25rem;box-shadow:0 8px 30px rgba(0,0,0,.12);z-index:20;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.consent p{margin:0;flex:1 1 18rem;font-size:.95rem}
+.consent-btns{display:flex;gap:.5rem}
+.consent button{font:inherit;font-weight:600;padding:.55rem 1.2rem;border-radius:999px;border:1px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;min-width:7rem}
+.consent button:hover{background:var(--ink);color:var(--bg)}
+.linkbtn{color:inherit}

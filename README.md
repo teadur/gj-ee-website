@@ -34,3 +34,7 @@ Any static host works: copy the whole folder to the web root.
    - `www` CNAME: teadur.github.io
    - If the apex has a CAA record, it must allow letsencrypt.org.
 5. Once the certificate is issued (up to 24 h), tick Enforce HTTPS.
+
+## Analytics
+
+Google Analytics 4 (`G-SS7QXBPWB7`) is set in `assets/consent.js`. gtag.js loads only after the visitor clicks Accept. Nothing from Google loads before that, and no cookies are set. The choice is stored in localStorage (`gj-consent`). The footer's "Küpsised" / "Cookies" link reopens the banner. Declining after accepting removes the `_ga` cookies.
